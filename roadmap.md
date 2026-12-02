@@ -22,11 +22,11 @@ Pillars are from `GAME_THEME.md`.
 ## Next: character
 
 ### Camera zoom (Exploration)
-- [ ] `zoom_in` / `zoom_out` input actions: mouse wheel plus `=` / `-`
-- [ ] Discrete zoom steps: 0.5, 1, 2, 3 (integer steps keep pixels even)
-- [ ] Max zoom out 0.5x: view is 960x540, matches the zone width, no void past camera limits
-- [ ] Max zoom in 3x
-- [ ] Keep zoom level across zone transitions (scene reloads, so store it in `Zones`)
+- [x] Zoom controls: mouse wheel plus `=` / `-` (hardcoded keys, not input actions)
+- [x] Discrete zoom steps: 0.5, 1, 2, 3 (integer steps keep pixels even)
+- [x] Max zoom out 0.5x: view is 960x540, matches the zone width, no void past camera limits
+- [x] Max zoom in 3x
+- [x] Keep zoom level across zone transitions (scene reloads, so stored in `Zones`)
 - [ ] Check HUD is unaffected (it is on a CanvasLayer)
 - [ ] Optional: smooth tween between steps
 

@@ -18,6 +18,7 @@ const LIST := {
 }
 
 static var current := "hearthvale"
+static var zoom_step := 1 # index into Player.ZOOMS, kept across zone reloads
 
 # Opening in the border is GAP_HALF*2 tiles wide, centred on the zone.
 const GAP_HALF := 3
