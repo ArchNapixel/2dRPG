@@ -14,6 +14,9 @@ size = Vector2(10, 8)
 tile_set = ExtResource("2")
 script = ExtResource("3")
 
+[node name="Objects" type="TileMapLayer" parent="Map"]
+tile_set = ExtResource("2")
+
 [node name="Player" type="CharacterBody2D" parent="."]
 position = Vector2(232, 120)
 script = ExtResource("1")
