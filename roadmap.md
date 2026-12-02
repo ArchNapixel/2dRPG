@@ -13,7 +13,8 @@ Pillars are from `GAME_THEME.md`.
 ## Next: world
 - [x] Y-sorting (Exploration, Fantasy)
 - [x] Six fixed 60x60 zones with biomes and danger levels (Exploration, Fantasy)
-- [ ] Zone transitions: edge exits and doors, remove dev zone switcher (Exploration)
+- [x] Zone transitions through border gaps (Exploration)
+- [ ] Doors into buildings (Exploration, Village building)
 - [ ] World map screen (Exploration)
 - [ ] Buildings and village layout (Village building)
 

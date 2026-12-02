@@ -18,3 +18,25 @@ const LIST := {
 }
 
 static var current := "hearthvale"
+
+# Opening in the border is GAP_HALF*2 tiles wide, centred on the zone.
+const GAP_HALF := 3
+static var arrive := Vector2(SIZE * 8 + 8, SIZE * 8 + 8) # where the player appears (px)
+
+static func in_gap(i: int) -> bool:
+	return i >= SIZE / 2 - GAP_HALF and i < SIZE / 2 + GAP_HALF
+
+# Leave the current zone through `side` ("n","s","e","w") from pixel position `pos`.
+# Returns false if that side has no exit.
+static func go(side: String, pos: Vector2) -> bool:
+	var exits: Dictionary = LIST[current].exits
+	if not exits.has(side):
+		return false
+	current = exits[side]
+	var far := SIZE * 16 - 24.0
+	match side:
+		"n": arrive = Vector2(pos.x, far)
+		"s": arrive = Vector2(pos.x, 24.0)
+		"w": arrive = Vector2(far, pos.y)
+		"e": arrive = Vector2(24.0, pos.y)
+	return true

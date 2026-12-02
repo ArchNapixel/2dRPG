@@ -17,14 +17,15 @@ func _ready() -> void:
 	var zone: Dictionary = Zones.LIST[Zones.current]
 	var b: Dictionary = BIOMES[zone.biome]
 	var objects: TileMapLayer = get_node("../Objects")
-	get_node("../HUD/ZoneName").text = "%s  (danger %d)  [1-6 switch zone]" % [zone.name, zone.danger] # dev only
+	get_node("../HUD/ZoneName").text = "%s  (danger %d)" % [zone.name, zone.danger]
+	get_node("../Player").position = Zones.arrive
 	var rng := RandomNumberGenerator.new()
 	rng.seed = zone.seed
 	for y in SIZE:
 		for x in SIZE:
 			var p := Vector2i(x, y)
 			var inside := x > 0 and y > 0 and x < SIZE - 1 and y < SIZE - 1
-			var on_path: bool = zone.biome == "village" and inside and (y == MID or y == MID - 1 or x == MID or x == MID - 1)
+			var on_path: bool = zone.biome == "village" and (y == MID or y == MID - 1 or x == MID or x == MID - 1)
 			var r := rng.randf()
 			var ground: Vector2i = b.alt if (x * 7 + y * 3) % 5 == 0 else b.base
 			if on_path:
@@ -33,9 +34,10 @@ func _ready() -> void:
 				ground = b.accent
 			set_cell(p, 0, ground)
 			if not inside:
-				objects.set_cell(p, 0, Vector2i(5, 0)) # bush border
-			elif on_path or (absi(x - MID) < 4 and absi(y - MID) < 4):
-				continue # keep paths and spawn clear
+				if not _near_exit(x, y, zone.exits, 1):
+					objects.set_cell(p, 0, Vector2i(5, 0)) # bush border, open at exits
+			elif on_path or (absi(x - MID) < 4 and absi(y - MID) < 4) or _near_exit(x, y, zone.exits, 8):
+				continue # keep paths, spawn and exits clear
 			elif r < b.tree_p:
 				if y >= 3:
 					for i in 3: # tree: 3 tiles tall, collision on the base
@@ -45,8 +47,6 @@ func _ready() -> void:
 			elif r < b.tree_p + b.rock_p + b.mush_p:
 				objects.set_cell(p, 0, Vector2i(5, 2)) # mushrooms
 
-# dev only: remove when zone transitions exist
-func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and event.keycode >= KEY_1 and event.keycode < KEY_1 + Zones.LIST.size():
-		Zones.current = Zones.LIST.keys()[event.keycode - KEY_1]
-		get_tree().reload_current_scene()
+# True if (x, y) is within d tiles of an exit gap.
+func _near_exit(x: int, y: int, exits: Dictionary, d: int) -> bool:
+	return (exits.has("n") and y < d and Zones.in_gap(x)) 		or (exits.has("s") and y >= SIZE - d and Zones.in_gap(x)) 		or (exits.has("w") and x < d and Zones.in_gap(y)) 		or (exits.has("e") and x >= SIZE - d and Zones.in_gap(y))
