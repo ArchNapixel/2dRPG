@@ -1,9 +1,11 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://player.gd" id="1"]
 [ext_resource type="TileSet" path="res://tileset.tres" id="2"]
 [ext_resource type="Script" path="res://map.gd" id="3"]
 [ext_resource type="Texture2D" path="res://assets/starter_village/16x16/characters/hero/hero_sheet.png" id="4"]
+
+[ext_resource type="Script" path="res://inventory_ui.gd" id="5"]
 
 [sub_resource type="RectangleShape2D" id="1"]
 size = Vector2(10, 8)
@@ -41,3 +43,6 @@ limit_bottom = 960
 [node name="ZoneName" type="Label" parent="HUD"]
 offset_left = 4.0
 offset_top = 2.0
+
+[node name="InventoryUI" type="CanvasLayer" parent="."]
+script = ExtResource("5")

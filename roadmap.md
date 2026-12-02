@@ -34,8 +34,13 @@ Pillars are from `GAME_THEME.md`.
 - [x] Item definitions in `inventory.gd`: id, name, icon, stack size (placeholders: wood, stone, mushroom, grain)
 - [x] `Inventory` autoload so state survives zone reloads
 - [x] Fixed slot grid with stacking; `add` / `remove` / `count`; handle overflow when full
-- [ ] Open/close key (`I`), movement paused while open
-- [ ] Inventory UI on the HUD layer: grid, icons, stack counts, selected slot, item name
+- [x] Open/close key (`Tab` or `I`), game paused while open
+- [x] Ark-style inventory screen: grid, icons, stack counts, selected slot, item info, search, hero portrait
+- [x] Dev key `F1` gives test items (remove when pickups exist)
+- [ ] "You" panel stat bars: health, stamina, food, water, level (with Stats and leveling)
+- [ ] Equipment slots: hands, armor (needs an equipment system)
+- [ ] Crafting tab (with Cooking and Baking recipes)
+- [ ] Pixel font for the UI (default font is blurry at 480x270)
 - [ ] World pickups: walk over or press interact (needs the interaction key)
 - [ ] Hotbar of 5 slots with number keys (once something is usable: tools, seeds)
 - [ ] Use and drop actions (needs farming or cooking)
