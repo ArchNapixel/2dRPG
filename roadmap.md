@@ -18,10 +18,35 @@ Pillars are from `GAME_THEME.md`.
 - [ ] World map screen (Exploration)
 - [ ] Buildings and village layout (Village building)
 
+## Next: character
+
+### Camera zoom (Exploration)
+- [ ] `zoom_in` / `zoom_out` input actions: mouse wheel plus `=` / `-`
+- [ ] Discrete zoom steps: 0.5, 1, 2, 3 (integer steps keep pixels even)
+- [ ] Max zoom out 0.5x: view is 960x540, matches the zone width, no void past camera limits
+- [ ] Max zoom in 3x
+- [ ] Keep zoom level across zone transitions (scene reloads, so store it in `Zones`)
+- [ ] Check HUD is unaffected (it is on a CanvasLayer)
+- [ ] Optional: smooth tween between steps
+
+### Inventory (RPG, Cooking, Baking, Farming)
+- [ ] Item definitions in one data file: id, name, icon, stack size (a few placeholders: wood, seeds)
+- [ ] `Inventory` autoload so state survives zone reloads
+- [ ] Fixed slot grid with stacking; `add` / `remove` / `count`; handle overflow when full
+- [ ] Open/close key (`I`), movement paused while open
+- [ ] Inventory UI on the HUD layer: grid, icons, stack counts, selected slot, item name
+- [ ] World pickups: walk over or press interact (needs the interaction key)
+- [ ] Hotbar of 5 slots with number keys (once something is usable: tools, seeds)
+- [ ] Use and drop actions (needs farming or cooking)
+- [ ] Item icons: Kenney tileset or new 16px art
+- [ ] Save/load: inventory serializes to a dictionary (built with Save and load)
+- Order: zoom, item data and autoload, UI, pickups, hotbar and use
+- Skipped for now: equipment slots, rarity, weight, drag-and-drop
+
 ## Then: gameplay
 - [ ] NPCs and dialogue box (RPG, Fantasy)
 - [ ] Interaction key (RPG)
-- [ ] Items and inventory (RPG, Cooking, Baking, Farming)
+- Items and inventory: see "Next: character"
 - [ ] Farming: plant, water, harvest (Farming)
 - [ ] Animals: feed and raise (Growing animals)
 - [ ] Cooking and baking recipes (Cooking, Baking)
