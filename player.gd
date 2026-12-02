@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED := 80.0
-const ANIM_FPS := 8.0
+const ANIM_FPS := 10.0
 
 @onready var sprite: Sprite2D = $Sprite
 var row := 0 # sheet rows: 0 down, 1 up, 2 left, 3 right
@@ -28,4 +28,5 @@ func _physics_process(delta: float) -> void:
 			row = 2 if v.x < 0 else 3
 		else:
 			row = 1 if v.y < 0 else 0
-	sprite.frame_coords = Vector2i(int(t) % 4, row)
+	# hero sheet: 3 rows per direction (idle, walk, attack), 6 columns
+	sprite.frame_coords = Vector2i(int(t) % 6, row * 3 + (0 if v == Vector2.ZERO else 1))

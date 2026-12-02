@@ -1,6 +1,6 @@
 [gd_resource type="TileSet" load_steps=3 format=3]
 
-[ext_resource type="Texture2D" path="res://assets/tiles/tilemap_packed.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/starter_village/16x16/tilesets/ground_tileset.png" id="1"]
 
 [sub_resource type="TileSetAtlasSource" id="1"]
 texture = ExtResource("1")
@@ -8,27 +8,20 @@ texture_region_size = Vector2i(16, 16)
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
-4:3/0 = 0
-4:0/0 = 0
-4:0/0/y_sort_origin = 32
-4:1/0 = 0
-4:1/0/y_sort_origin = 16
-4:2/0 = 0
-4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, 0, 4, 0, 4, 8, -4, 8)
-1:9/0 = 0
 3:0/0 = 0
-3:0/0/y_sort_origin = 32
-3:1/0 = 0
-3:1/0/y_sort_origin = 16
-3:2/0 = 0
-3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, 0, 4, 0, 4, 8, -4, 8)
-5:2/0 = 0
+4:0/0 = 0
 5:0/0 = 0
-5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7, -6, 7, -6, 7, 8, -7, 8)
-7:3/0 = 0
-7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
 
 [resource]
 tile_size = Vector2i(16, 16)
-physics_layer_0/collision_layer = 1
 sources/0 = SubResource("1")

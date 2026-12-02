@@ -14,6 +14,7 @@ Pillars are from `GAME_THEME.md`.
 - [x] Y-sorting (Exploration, Fantasy)
 - [x] Six fixed 60x60 zones with biomes and danger levels (Exploration, Fantasy)
 - [x] Zone transitions through border gaps (Exploration)
+- [x] Swap to Starter Village art: ground tiles, nature sprites, hero (Fantasy, Exploration)
 - [ ] Doors into buildings (Exploration, Village building)
 - [ ] World map screen (Exploration)
 - [ ] Buildings and village layout (Village building)
