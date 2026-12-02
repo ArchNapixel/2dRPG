@@ -31,9 +31,9 @@ Pillars are from `GAME_THEME.md`.
 - [ ] Optional: smooth tween between steps
 
 ### Inventory (RPG, Cooking, Baking, Farming)
-- [ ] Item definitions in one data file: id, name, icon, stack size (a few placeholders: wood, seeds)
-- [ ] `Inventory` autoload so state survives zone reloads
-- [ ] Fixed slot grid with stacking; `add` / `remove` / `count`; handle overflow when full
+- [x] Item definitions in `inventory.gd`: id, name, icon, stack size (placeholders: wood, stone, mushroom, grain)
+- [x] `Inventory` autoload so state survives zone reloads
+- [x] Fixed slot grid with stacking; `add` / `remove` / `count`; handle overflow when full
 - [ ] Open/close key (`I`), movement paused while open
 - [ ] Inventory UI on the HUD layer: grid, icons, stack counts, selected slot, item name
 - [ ] World pickups: walk over or press interact (needs the interaction key)

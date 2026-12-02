@@ -5,6 +5,10 @@ config/name="2dRPG"
 run/main_scene="res://menu.tscn"
 config/features=PackedStringArray("4.3")
 
+[autoload]
+
+Inventory="*res://inventory.gd"
+
 [display]
 window/size/viewport_width=480
 window/size/viewport_height=270
