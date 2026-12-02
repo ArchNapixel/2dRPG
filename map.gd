@@ -31,8 +31,8 @@ func _ready() -> void:
 			elif c == ",": ground = Vector2i(2, 0)
 			set_cell(p, 0, ground)
 			match c:
-				"#": $Objects.set_cell(p, 0, Vector2i(5, 0))
-				"o": $Objects.set_cell(p, 0, Vector2i(7, 3))
+				"#": get_node("../Objects").set_cell(p, 0, Vector2i(5, 0))
+				"o": get_node("../Objects").set_cell(p, 0, Vector2i(7, 3))
 				"T":
 					for i in 3:
-						$Objects.set_cell(p + Vector2i(0, i - 2), 0, Vector2i(4, i))
+						get_node("../Objects").set_cell(p + Vector2i(0, i - 2), 0, Vector2i(4, i))

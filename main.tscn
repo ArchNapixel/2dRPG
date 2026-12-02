@@ -9,12 +9,15 @@
 size = Vector2(10, 8)
 
 [node name="Main" type="Node2D"]
+y_sort_enabled = true
 
 [node name="Map" type="TileMapLayer" parent="."]
+z_index = -1
 tile_set = ExtResource("2")
 script = ExtResource("3")
 
-[node name="Objects" type="TileMapLayer" parent="Map"]
+[node name="Objects" type="TileMapLayer" parent="."]
+y_sort_enabled = true
 tile_set = ExtResource("2")
 
 [node name="Player" type="CharacterBody2D" parent="."]
