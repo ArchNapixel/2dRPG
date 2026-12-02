@@ -1,0 +1,94 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://menu.gd" id="1"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1, 0.1, 0.15, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Center/Buttons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "2dRPG"
+horizontal_alignment = 1
+
+[node name="Play" type="Button" parent="Center/Buttons"]
+layout_mode = 2
+text = "Play"
+
+[node name="About" type="Button" parent="Center/Buttons"]
+layout_mode = 2
+text = "About"
+
+[node name="Settings" type="Button" parent="Center/Buttons"]
+layout_mode = 2
+text = "Settings"
+
+[node name="Quit" type="Button" parent="Center/Buttons"]
+layout_mode = 2
+text = "Return to Desktop"
+
+[node name="About" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Text" type="Label" parent="Center/About"]
+layout_mode = 2
+text = "A fantasy RPG about exploring, fighting monsters, farming, cooking and building a village."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Back" type="Button" parent="Center/About"]
+layout_mode = 2
+text = "Back"
+
+[node name="Settings" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Fullscreen" type="CheckBox" parent="Center/Settings"]
+layout_mode = 2
+text = "Fullscreen"
+
+[node name="VolumeLabel" type="Label" parent="Center/Settings"]
+layout_mode = 2
+text = "Volume"
+
+[node name="Volume" type="HSlider" parent="Center/Settings"]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="Back" type="Button" parent="Center/Settings"]
+layout_mode = 2
+text = "Back"

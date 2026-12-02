@@ -29,6 +29,7 @@ Pillars are from `GAME_THEME.md`.
 
 ## Later: polish
 - [ ] Save and load
-- [ ] Menus (title, pause)
+- [x] Title menu (play, about, settings, quit)
+- [ ] Pause menu
 - [ ] Music and sound effects
 - [ ] Windows export build
