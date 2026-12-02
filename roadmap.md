@@ -11,8 +11,10 @@ Pillars are from `GAME_THEME.md`.
 - [x] Real tileset (Kenney Tiny Town)
 
 ## Next: world
-- [ ] Bigger map with y-sorting (Exploration, Fantasy)
-- [ ] Multiple maps and door/transitions (Exploration, Village building)
+- [x] Y-sorting (Exploration, Fantasy)
+- [x] Six fixed 60x60 zones with biomes and danger levels (Exploration, Fantasy)
+- [ ] Zone transitions: edge exits and doors, remove dev zone switcher (Exploration)
+- [ ] World map screen (Exploration)
 - [ ] Buildings and village layout (Village building)
 
 ## Then: gameplay
