@@ -3,7 +3,7 @@
 Pillars are from `GAME_THEME.md`.
 
 ## Done
-- [x] Godot project setup (pixel settings, 384x216)
+- [x] Godot project setup (pixel settings, 480x270)
 - [x] Tilemap and ASCII map
 - [x] Player movement
 - [x] Player sprite with animation

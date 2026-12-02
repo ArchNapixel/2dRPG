@@ -1,6 +1,6 @@
 # 2dRPG
 
-2D pixel-art RPG in Godot 4.7 (GDScript). Base resolution 384x216, 16px tiles, top-down view.
+2D pixel-art RPG in Godot 4.7 (GDScript). Base resolution 480x270, 16px tiles, top-down view.
 
 ## Rules
 
